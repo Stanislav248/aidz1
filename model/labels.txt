@@ -1,0 +1,3 @@
+0 Hands up
+1 Hands down
+2 no gesture
